@@ -41,7 +41,7 @@
 <p>• Профіль: імʼя, @нікнейм, «про себе», кольори профілю, фото аватара й обкладинки (якщо ти їх додав), до 4 улюблених аніме.</p>
 <p>• Списки й активність: аніме у твоїх списках, статуси, прогрес серій, оцінки, позначки сповіщень, історія переглядів з датами.</p>
 <p>• Технічні дані входу: сесії входу, час входу і IP-адреса в журналах безпеки нашого постачальника Supabase.</p>
-<p>• Імпорт списку: якщо ти імпортуєш список з іншого сервісу (файл MyAnimeList, Shikimori, AniList або таблицю CSV), ми зберігаємо з цього файлу лише назви аніме, статуси, прогрес серій і оцінки. Решту вмісту файлу (наприклад, імʼя користувача в іншому сервісі) не зберігаємо і нікуди не надсилаємо; сам файл лишається на телефоні.</p>
+<p>• Імпорт списку: якщо ти імпортуєш список з іншого сервісу (файл у форматі MyAnimeList XML — його дають MyAnimeList, Shikimori та сторонні експортери — або таблицю CSV), ми зберігаємо з цього файлу лише назви аніме, статуси, прогрес серій і оцінки. Решту вмісту файлу (наприклад, імʼя користувача в іншому сервісі) не зберігаємо і нікуди не надсилаємо; сам файл лишається на телефоні.</p>
 <p>• Пропозиції «це філер»: якщо ти надсилаєш пропозицію, ми зберігаємо тайтл, номер серії, тип і id твого акаунта (щоб відсіяти спам). Після схвалення серія потрапляє в загальний список без твоїх даних.</p>
 <p>• Пропозиції «Де подивитися легально»: якщо ти пропонуєш платформу або повідомляєш, що тайтл більше недоступний чи там інша озвучка, ми зберігаємо тайтл, платформу, посилання, мови і id твого акаунта (щоб відсіяти спам). Після перевірки платформа показується всім без твоїх даних.</p>
 <p>Також (з акаунтом і без) у разі збою застосунок надсилає технічний звіт про помилку: що саме зламалось, модель iPhone, версія iOS і застосунку. Звіт не містить email, імені, id акаунта, IP-адреси чи твоїх списків — лише те, що потрібно, щоб знайти і виправити помилку.</p>
@@ -55,7 +55,7 @@
 <h2>5. Де зберігаються дані і хто ще їх обробляє</h2>
 <p>• Supabase (supabase.com) — база даних, вхід в акаунт і сховище фото. Supabase обробляє дані від нашого імені й лише для роботи застосунку.</p>
 <p>• Поштовий сервіс, через який надсилаються листи з кодом входу, — отримує лише твій email і текст листа.</p>
-<p>• Hikka.io та AniList — звідси застосунок бере назви, описи, постери й розклад аніме. Твоїх особистих даних ми їм не передаємо; як і будь-який сайт, вони бачать лише IP-адресу запиту.</p>
+<p>• Hikka.io — звідси застосунок бере назви, описи, постери, розклад серій і трейлери аніме. Твоїх особистих даних ми Hikka не передаємо; як і будь-який сайт, вона бачить лише IP-адресу запиту і те, що запит іде із застосунку Mita.</p>
 <p>• YouTube (Google) — трейлери відтворюються вбудованим плеєром YouTube у режимі youtube-nocookie і лише після того, як ти натиснеш «▶». Тоді YouTube бачить IP-адресу і дані про відтворення за своєю політикою конфіденційності.</p>
 <p>• Sentry (sentry.io) — отримує технічні звіти про збої (див. розділ 3) і зберігає їх до 90 днів.</p>
 <p>Ми не продаємо і не передаємо твої дані іншим компаніям, окрім перелічених вище, хіба що цього вимагатиме закон.</p>
@@ -95,7 +95,7 @@
 <p>• Profile: name, @nickname, bio, profile colors, avatar and cover photos (if you add them), up to 4 favorite anime.</p>
 <p>• Lists and activity: anime in your lists, statuses, episode progress, scores, notification toggles, watch history with dates.</p>
 <p>• Technical sign-in data: sign-in sessions, sign-in times and IP address in the security logs of our provider Supabase.</p>
-<p>• List import: if you import a list from another service (a MyAnimeList, Shikimori or AniList file, or a CSV table), we keep only the anime titles, statuses, episode progress and scores from that file. We do not keep or send anywhere the rest of the file (for example, your username on the other service); the file itself stays on your phone.</p>
+<p>• List import: if you import a list from another service (a file in MyAnimeList XML format — produced by MyAnimeList, Shikimori and third-party exporters — or a CSV table), we keep only the anime titles, statuses, episode progress and scores from that file. We do not keep or send anywhere the rest of the file (for example, your username on the other service); the file itself stays on your phone.</p>
 <p>• “This is filler” suggestions: if you send one, we keep the title, episode number, type and your account id (to filter out spam). Once approved, the episode goes into the shared list without your data.</p>
 <p>• “Where to watch legally” suggestions: if you suggest a platform or report that a title is no longer available or has a different dub, we keep the title, platform, link, languages and your account id (to filter out spam). Once checked, the platform is shown to everyone without your data.</p>
 <p>Also (with or without an account), if something goes wrong the app sends a technical error report: what broke, iPhone model, iOS and app version. The report does not include your email, name, account id, IP address or your lists — only what is needed to find and fix the bug.</p>
@@ -109,7 +109,7 @@
 <h2>5. Where data is stored and who else processes it</h2>
 <p>• Supabase (supabase.com) — database, sign-in and photo storage. Supabase processes data on our behalf and only to run the app.</p>
 <p>• The email service used to send sign-in codes — receives only your email address and the message text.</p>
-<p>• Hikka.io and AniList — the app gets anime titles, synopses, posters and schedules from them. We do not share your personal data with them; like any website, they only see the IP address of the request.</p>
+<p>• Hikka.io — the app gets anime titles, synopses, posters, episode schedules and trailers from it. We do not share your personal data with Hikka; like any website, it only sees the IP address of the request and that the request comes from the Mita app.</p>
 <p>• YouTube (Google) — trailers play in the embedded YouTube player (youtube-nocookie mode) and only after you tap “▶”. Then YouTube sees your IP address and playback data under its own privacy policy.</p>
 <p>• Sentry (sentry.io) — receives technical crash reports (see section 3) and keeps them for up to 90 days.</p>
 <p>We do not sell or share your data with other companies except those listed above, unless required by law.</p>
